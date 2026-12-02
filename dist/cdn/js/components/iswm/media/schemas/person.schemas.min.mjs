@@ -1,0 +1,1 @@
+import{z as o}from"https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@5bf9166f897ba640f5161ca23f638e4b94b67be2/dist/cdn/lib/zod.min.mjs";var r=o.object({usuario:o.string(),nombre:o.string().nullable(),detalle:o.string(),compacto:o.boolean()});export{r as PersonPropsSchema};

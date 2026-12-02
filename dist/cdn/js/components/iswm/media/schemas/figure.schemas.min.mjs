@@ -1,0 +1,1 @@
+import{z as e}from"https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@5bf9166f897ba640f5161ca23f638e4b94b67be2/dist/cdn/lib/zod.min.mjs";var t=e.enum(["framed","plain"]),r=e.enum(["contain","cover"]),n=e.object({href:e.string()});
