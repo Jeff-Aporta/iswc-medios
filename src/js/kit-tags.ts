@@ -41,7 +41,9 @@ export const PREFIJO = 'iswm';
 export const APP_TAGS: readonly string[] = ['iswc-ai-tool', 'iswc-avatar', 'iswc-barcode-scanner', 'iswc-barcode', 'iswc-figure', 'iswc-image-editor', 'iswc-media-recorder', 'iswc-parallax-collage', 'iswc-person', 'iswc-qrcode', 'iswc-speech', 'iswc-theme-img', 'iswc-video-playlist', 'iswc-video', 'iswc-csv-edit', 'iswc-csv-view', 'iswc-docx-view', 'iswc-file-edit', 'iswc-file-view', 'iswc-pptx-view', 'iswc-txt-edit', 'iswc-txt-view', 'iswc-pdf-viewer'];
 
 /** Componentes por vista del plugin. */
-export const VIEW_TAGS: Record<string, readonly string[]> = {};
+export const VIEW_TAGS: Record<string, readonly string[]> = {
+  estudio: ['iswm-estudio-medios'],
+};
 
 export type AppTag = string;
 export type Vista = string;

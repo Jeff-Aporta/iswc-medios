@@ -6,7 +6,7 @@
  * registra AQUÍ con una línea. Todo setter de `props` pasa por `revisarProps`.
  */
 import { avisarPropsNoIdentificadas, clavesDe, instalarVigilanciaAtributos } from './zod.js';
-import { IswmAppPropsSchema, IswmHolaPropsSchema } from '../consts/schemas/componentes.schemas.js';
+import { IswmAppPropsSchema, IswmEstudioMediosPropsSchema, IswmHolaPropsSchema } from '../consts/schemas/componentes.schemas.js';
 
 const MAPA = new Map<string, ReadonlySet<string>>();
 
@@ -16,6 +16,7 @@ export function registrarClaves(tag: string, esquema: { shape: object }): void {
 
 registrarClaves('iswm-app', IswmAppPropsSchema);
 registrarClaves('iswm-hola', IswmHolaPropsSchema);
+registrarClaves('iswm-estudio-medios', IswmEstudioMediosPropsSchema);
 
 export function revisarProps(tag: string, valor: unknown): void {
   if (!valor || typeof valor !== 'object') return;

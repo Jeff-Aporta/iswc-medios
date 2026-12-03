@@ -34,6 +34,8 @@ ejemplo vivo en la galería.
 
 **Modal de la bienvenida** `[W-CAT-03]`: «Ver cómo está hecha» abre un modal «Cómo está hecha» con la regla de los cuatro archivos y los comandos para empezar (`deno install`, `deno task build`, `deno task serve`, `deno task test:all`, uno por línea con su propósito alineado). «Entendido», Esc o un clic fuera lo cierran. Abrir y cerrar se avisan con `iswm-hola-modal { abierto }`. `props = { modal = false }` lo abre o cierra desde fuera sin repintar el resto.
 
+**`<iswm-estudio-medios>` — shell de la vista `estudio`** `[W-CAT-05]`: la página de la LIB que junta los componentes de medios (figura, persona y QR) con la maquetación de la vista. `props = { titulo }`. Su spec: [`80-vista-estudio.md`](80-vista-estudio.md).
+
 ## 3. Guía HOW WEAK
 
 - [HW-COMP-01] El componente solo pinta y emite; la lógica vive en `utils/` (vista) o `src/js/` (compartida).

@@ -17,6 +17,9 @@ import {mapaRutas, PREFIJO, SHELL_CRITICO, tagsArranque, APP_TAGS } from '../js/
 const fuente = (rel: string) => `${rel.startsWith('js/') ? `src/${rel}` : rel}.ts`;
 // El módulo que el HTML importa al arrancar (`import('./dist/cdn/js/kit-tags.min.mjs')`).
 const MODULO_ARRANQUE = 'src/js/kit-tags.ts';
+// La vista «estudio»: los tags del kit que usa y los del plugin que pinta (su shell y sus hijos).
+const VISTA_KIT = ['iswc-card', 'iswc-tag', 'iswc-icon'];
+const VISTA_APP = ['iswm-estudio-medios', 'iswc-figure', 'iswc-person', 'iswc-qrcode'];
 const raiz = join(import.meta.dirname!, '..', '..');
 const version = (JSON.parse(Deno.readTextFileSync(join(raiz, 'deno.json'))) as { version?: string }).version ?? '0.1.0';
 
@@ -28,6 +31,9 @@ const opts = {
   html: [
     // La demo del plugin es la raíz (index.html): el shell compartido del kit (iswc-doc-demo + montarGaleria).
     { archivo: 'index.html', kit: [...SHELL_CRITICO], app: [...tagsArranque(), MODULO_ARRANQUE] },
+    // La vista «estudio» y su demo: el shell de la vista y los componentes que pinta (del kit y del plugin).
+    { archivo: 'view/estudio/index.html', kit: VISTA_KIT, app: [...VISTA_APP, MODULO_ARRANQUE] },
+    { archivo: 'view/estudio/demo/index.html', kit: VISTA_KIT, app: [...VISTA_APP, MODULO_ARRANQUE] },
   ],
   plugin: { registra: [...APP_TAGS], app: 'iswc-medios', repo: 'Jeff-Aporta/iswc-medios', titulo: 'Medios ISWC', version },
 };

@@ -20,6 +20,12 @@ export const IswmHolaPropsSchema = z.object({
 });
 export type IswmHolaProps = z.infer<typeof IswmHolaPropsSchema>;
 
+/** `<iswm-estudio-medios>`: el shell de la vista `estudio`. `titulo` es el encabezado de la página. */
+export const IswmEstudioMediosPropsSchema = z.object({
+  titulo: z.string().default('Estudio de medios'),
+});
+export type IswmEstudioMediosProps = z.infer<typeof IswmEstudioMediosPropsSchema>;
+
 /** Tarjeta de la portada (dominio de la vista `hola`). */
 export const CaracteristicaSchema = z.object({ icono: z.string(), titulo: z.string().min(1), texto: z.string().min(1) });
 export type Caracteristica = z.infer<typeof CaracteristicaSchema>;

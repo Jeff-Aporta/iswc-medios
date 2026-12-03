@@ -90,5 +90,9 @@
   {
     "tag": "iswc-pdf-viewer",
     "file": "../../src/js/components/iswm/overlays/pdf-viewer.json?v=aa7e86e7"
+  },
+  {
+    "tag": "iswm-estudio-medios",
+    "file": "../estudio/components/iswm-estudio-medios.json?v=638b1b23"
   }
 ]
