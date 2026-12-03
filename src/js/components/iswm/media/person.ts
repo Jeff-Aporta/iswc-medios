@@ -1,9 +1,9 @@
 // @contexto INDICE.md · src/components/media/person.md
-import { atributosDe, PropsElement } from '@jeff-aporta/iswc-base/core/props-element.js';
+import { atributosDe, PropsElement } from '@jeff-aporta/iswc-base/core/props-element.min.mjs';
 import { PersonPropsSchema } from './schemas/person.schemas.js';
 import type { PersonProps } from './schemas/person.schemas.js';
 import './avatar.js';
-import { define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
+import { define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
 import css from 'iswc:css';
 
 /**

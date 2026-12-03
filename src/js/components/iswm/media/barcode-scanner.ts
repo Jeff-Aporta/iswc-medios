@@ -1,6 +1,6 @@
 // @contexto INDICE.md · src/components/media/barcode-scanner.md
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import { setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import { setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
 import type { BarcodeDetectorCtor, DetectedBarcode } from "./schemas/barcode-scanner.schemas.js";
 import css from 'iswc:css';
 import type { BarcodeScannerEventos } from './schemas/barcode-scanner.schemas.js';

@@ -30,11 +30,11 @@
  *        tools-right
  */
 
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import { withStyleAttrs } from '@jeff-aporta/iswc-base/core/attrs.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import { withStyleAttrs } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
 
 import './video.js';
-import '@jeff-aporta/iswc-base/components/media/icon.js';
+import '@jeff-aporta/iswc-base/media/icon.min.mjs';
 import type { IswcVideo, VideoList, MediaObsBag, ActivateOptions, ApplyActiveOptions } from "./schemas/video-playlist.schemas.js";
 import css from 'iswc:css';
 import type { VideoPlaylistEventos } from './schemas/video-playlist.schemas.js';

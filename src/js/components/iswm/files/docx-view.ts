@@ -1,6 +1,6 @@
 // @contexto INDICE.md · src/components/files/docx-view.md
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import { setOptionalAttr, setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import { setOptionalAttr, setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
 import { loadArrayBuffer, resolveFileSource, loadCdnScript, MAMMOTH_CDN } from './utils/file-source.js';
 import { pintarEstado, sincronizarAlto } from './utils/file-estado.js';
 import type { MammothApi } from "./schemas/docx-view.schemas.js";

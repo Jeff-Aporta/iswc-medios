@@ -1,6 +1,6 @@
 // @contexto INDICE.md · src/components/files/txt-edit.md
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import { setOptionalAttr, setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import { setOptionalAttr, setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
 import { loadText, resolveFileSource } from './utils/file-source.js';
 import { sincronizarAlto } from './utils/file-estado.js';
 import css from 'iswc:css';

@@ -1,12 +1,12 @@
 // @contexto INDICE.md · src/components/media/theme-img.md
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import { setStringAttr, MEDIA_SHAPE } from '@jeff-aporta/iswc-base/core/attrs.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import { setStringAttr, MEDIA_SHAPE } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
 import {
   findThemeContainer,
   readTheme,
   watchThemeContainer,
-} from '@jeff-aporta/iswc-base/core/dom.js';
-import { type MediaShape } from '@jeff-aporta/iswc-base/core/schemas/attrs.schemas.js';
+} from '@jeff-aporta/iswc-base/core/dom.min.mjs';
+import { type MediaShape } from '@jeff-aporta/iswc-base/core/schemas/attrs.schemas.ts';
 import css from 'iswc:css';
 import type { ThemeImgEventos } from './schemas/theme-img.schemas.js';
 

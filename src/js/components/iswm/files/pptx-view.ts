@@ -1,7 +1,7 @@
 // @contexto INDICE.md · src/components/files/pptx-view.md
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import { setOptionalAttr, setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.js';
-import { escapeHtml } from '@jeff-aporta/iswc-base/core/dom.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import { setOptionalAttr, setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
+import { escapeHtml } from '@jeff-aporta/iswc-base/core/dom.min.mjs';
 import { loadArrayBuffer, resolveFileSource, JSZIP_CDN, loadCdnScript, PPTX_PREVIEW_CDN } from './utils/file-source.js';
 import { pintarEstado, sincronizarAlto } from './utils/file-estado.js';
 import type { ZipLike } from "./schemas/pptx-view.schemas.js";

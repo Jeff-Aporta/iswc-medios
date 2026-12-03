@@ -363,8 +363,15 @@
     }
   },
   "remote": {
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-2GHB5Y6L.mjs": "b585e2c3fa57e53af179783f22c59b465379747edd301c2fdf6583193872c556",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-5XFYD3KA.mjs": "dbe15c2b9633a1b8567aa323eccc254657465c1d2b72ca7c663902e78b034204",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-7IBSWVMF.mjs": "9f1d5f8a1be7ebe37871d8e0e8c740b7f5e36f6fdaee6077842c4f91366e323a",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-CMZVHIC2.mjs": "8bce1d3aa493e16931085499d11b51b9169c60048ccac5a3c4ca07fe72356f72",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-GTH5CESO.mjs": "2a8a5e22ee4c6183129b57147b50863115184ca5b70efe4c8028ac611cbf474f",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-MURMHKXW.mjs": "5c8309fec88f8b9f30c834bb123ad67cd71125fbd3140a5515e4cfa0a008d0aa",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-MYZMGTHD.mjs": "9be6c3f25eebc4372300bdb7582becae9ca708ff276106c450874817f62821b5",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-USDNRHPF.mjs": "0d58b0ce946f5293f2e60b8066801556071a52995385b0114c680a79e49e7cc9",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-XLAGB6ZC.mjs": "2576f6c782489b1c18e01aaa1743be35ac4fd7b1d3843779fcd9c2485e61f018",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-ZDW54QUG.mjs": "3bed9bb866bff6d0321e3f07cd862f4838c5865254c3ea36248e43249eb548fe",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/_chunks/chunk-ZXHG7AE6.mjs": "f12f7d3ad89b19060f29d4c1fe9e2879078b991b10f86794b355d2252a5b4bb2",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/build/alias.ts": "a640f598b65fe7fe65aff2a05bbd8bce9a4ed6c73bae1e9d7c09e28f7655523d",
@@ -377,7 +384,13 @@
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/build/hash.ts": "ffea7c203ff269db85625f409bd64282964867cb935dd15cdd4cd44e19a2b892",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/build/lote-kit.ts": "0f322f544b3c9e2782167a0c9d5e4f88f0196ec38b7ae16966f21d4171cc7c0b",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/build/stamp-hashes.ts": "71276bd7c75aab72addfa25d59208eb3cbe3d60155ba402df7a0828bce5a11b6",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/core/attrs.min.mjs": "5d6ee50b08ea33c9b50fda1b472050cd8950df9d056e5245462cc5863043815c",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/core/dom.min.mjs": "daf1262289ac6916b8eacc32242e3ebe42e31bec9301f2b5503219a263a4a9fc",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/core/i18n/en.min.mjs": "9bf99dcd6a92459068a33926bd499322d36a86211efef0816b755b9fa28e97c5",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/core/iswc-element.min.mjs": "39519e765742cc39002043b25558c93c07a8a188301753382139b33f42ac2b5e",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/core/props-element.min.mjs": "f77947ebffc4e1fe89bc6c69f79e4ee3db3a21b92d24fa98ab925bc9f4dcd9cf",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/lib/zod.min.mjs": "b074f6955c3f8d61358f1667d00a4fc12c55055d06fa1273095b119e50a13998",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/media/icon.min.mjs": "9452caa7d62aa2bf7a7139ee96a3cfde5a9e0fc2773c20d7e9bcb1dcd091d337",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2/dist/cdn/_chunks/chunk-5XFYD3KA.mjs": "dbe15c2b9633a1b8567aa323eccc254657465c1d2b72ca7c663902e78b034204",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2/dist/cdn/_chunks/chunk-BJLZDPJS.mjs": "f12f7d3ad89b19060f29d4c1fe9e2879078b991b10f86794b355d2252a5b4bb2",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2/dist/cdn/_chunks/chunk-CMZVHIC2.mjs": "8bce1d3aa493e16931085499d11b51b9169c60048ccac5a3c4ca07fe72356f72",
@@ -408,6 +421,8 @@
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@5bf9166f897ba640f5161ca23f638e4b94b67be2/dist/cdn/build/lote-kit.ts": "0f322f544b3c9e2782167a0c9d5e4f88f0196ec38b7ae16966f21d4171cc7c0b",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@5bf9166f897ba640f5161ca23f638e4b94b67be2/dist/cdn/build/stamp-hashes.ts": "71276bd7c75aab72addfa25d59208eb3cbe3d60155ba402df7a0828bce5a11b6",
     "https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@5bf9166f897ba640f5161ca23f638e4b94b67be2/dist/cdn/core/iswc-element.min.mjs": "39519e765742cc39002043b25558c93c07a8a188301753382139b33f42ac2b5e",
+    "https://esm.sh/qrcode-generator@1.4.4": "d33beb900d8b69ddd66636d59b6eda02f0a0c05c4d68c448f4cd59bd4a6d809c",
+    "https://esm.sh/qrcode-generator@1.4.4/denonext/qrcode-generator.mjs": "3196e62534208e54c1d671150b695b788c7d8294a026ff1b1f426734e8e73549",
     "https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/main/dist/cdn/vendor-distributions/client/tools/download-iconify.mjs": "6b5492c65fc2610113e4bbf08c1e5a44e62e0c6866c8cdd33aa36c42d7870fa1"
   },
   "workspace": {

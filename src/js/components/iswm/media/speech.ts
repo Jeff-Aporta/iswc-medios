@@ -1,6 +1,6 @@
 // @contexto INDICE.md · src/components/media/speech.md
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import { setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import { setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
 import type { SpeechRecognitionEvent, SpeechRecognitionErrorEvent, SpeechRecognitionInstance, SpeechRecognitionCtor, SpeechRecognitionConstructorBag } from "./schemas/speech.schemas.js";
 import css from 'iswc:css';
 import type { SpeechEventos } from './schemas/speech.schemas.js';

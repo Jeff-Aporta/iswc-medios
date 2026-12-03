@@ -1,7 +1,7 @@
 // @contexto INDICE.md · src/components/media/avatar.md
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import '@jeff-aporta/iswc-base/components/media/icon.js';
-import { setStringAttr, DEFAULT_MEDIA_SHAPE, MEDIA_SHAPE } from '@jeff-aporta/iswc-base/core/attrs.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import '@jeff-aporta/iswc-base/media/icon.min.mjs';
+import { setStringAttr, DEFAULT_MEDIA_SHAPE, MEDIA_SHAPE } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
 import css from 'iswc:css';
 import type { AvatarEventos, AvatarShape } from './schemas/avatar.schemas.js';
 

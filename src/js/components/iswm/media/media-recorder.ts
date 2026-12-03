@@ -1,6 +1,6 @@
 // @contexto INDICE.md · src/components/media/media-recorder.md
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import { setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import { setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
 import css from 'iswc:css';
 import type { MediaRecorderEventos } from './schemas/media-recorder.schemas.js';
 

@@ -1,9 +1,9 @@
 // @contexto INDICE.md · src/components/media/video.md
-import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.js';
-import { withStyleAttrs, setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.js';
+import { emit, IswcElement, define } from '@jeff-aporta/iswc-base/core/iswc-element.min.mjs';
+import { withStyleAttrs, setStringAttr } from '@jeff-aporta/iswc-base/core/attrs.min.mjs';
 
-import '@jeff-aporta/iswc-base/components/actions/check-icon-button.js';
-import '@jeff-aporta/iswc-base/components/media/icon.js';
+import '@jeff-aporta/iswc-base/actions/check-icon-button.min.mjs';
+import '@jeff-aporta/iswc-base/media/icon.min.mjs';
 import type { IswcCheckIconButton } from "./schemas/video.schemas.js";
 import css from 'iswc:css';
 import type { VideoEventos } from './schemas/video.schemas.js';
