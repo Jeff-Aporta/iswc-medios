@@ -40,7 +40,11 @@ iswc-medios/
 │   ├── styles/                 ← _tokens.scss, _mixins.scss, app.scss
 │   ├── utils/build.ts          ← build (construirApp con `plugin`)
 │   └── vendor/iswc-base/       ← tools del kit (no editar)
-├── view/demo/                  ← galería de componentes (manifest.json)
+├── view/
+│   ├── demo/                     ← galería de componentes (manifest.json)
+│   └── estudio/                  ← la vista propia de la LIB (index.html, README.md, demo/, components/, utils/)
+├── docs/                         ← documentación del repo (índice + visor)
+├── agents/                       ← material de los agentes (specs, runbooks, scripts)
 ├── scripts/{build,gate,vendor}/
 ├── tests/<area>/*.test.ts      ← pruebas (formato común del kit)
 ├── specs/                      ← FOUNDATION, W2H, especificar-what, foundation/, iswc/
@@ -52,8 +56,9 @@ iswc-medios/
 1. Vanilla + Web Components, Deno. Cero React/MUI/JSX/Babel, cero bundler en runtime.
 2. UI con el kit (`iswc-*`): no reinventar botones, campos, diálogos, tablas, toasts, iconos ni formatos.
 3. Colores solo por tokens `--iswc-*`; estilos en `.scss` hermano del componente.
-4. Cada componente: `.ts` + `.scss` + `.md` + `.json`, registrado UNA vez en `src/js/kit-tags.ts` (`APP_TAGS` +
-   `RUTAS`) y en `view/demo/manifest.json`.
+4. Cada componente: `.ts` + `.scss` + `.md` + `.json`, registrado UNA vez en `src/js/kit-tags.ts` (los
+   transversales en `APP_TAGS` + `RUTAS`; los de una vista en `VIEW_TAGS.<vista>`) y en
+   `view/demo/manifest.json`.
 5. Tipos con Zod en `src/js/consts/schemas/*.schemas.ts`; datos externos se parsean, nunca `as`.
 6. Pines fijos: un SHA de 40 hex del kit en toda la LIB; tools vendorizadas al mismo SHA. Nunca `@main`.
 7. `src/vendor/` no se edita: se cambia en el kit y se re-vendoriza (`deno task vendor:ISWC`).
