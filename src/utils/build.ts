@@ -29,7 +29,7 @@ const opts = {
     // La demo del plugin es la raíz (index.html): el shell compartido del kit (iswc-doc-demo + montarGaleria).
     { archivo: 'index.html', kit: [...SHELL_CRITICO], app: [...tagsArranque(), MODULO_ARRANQUE] },
   ],
-  plugin: { registra: [...APP_TAGS], app: 'iswc-medios', repo: 'Jeff-Aporta/iswc-medios', titulo: 'Jeff-Aporta/iswc-medios', version },
+  plugin: { registra: [...APP_TAGS], app: 'iswc-medios', repo: 'Jeff-Aporta/iswc-medios', titulo: 'Medios ISWC', version },
 };
 
 /**
