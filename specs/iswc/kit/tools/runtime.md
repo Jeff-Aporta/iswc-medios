@@ -1,4 +1,4 @@
-<!-- Copia de skills/iswc-base/tools/runtime.md del kit Jeff-Aporta/is-webcomponents@5bf9166f897ba640f5161ca23f638e4b94b67be2. No editar: se refresca con `deno task vendor:iswc`. -->
+<!-- Copia de skills/iswc-base/tools/runtime.md del kit Jeff-Aporta/is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2. No editar: se refresca con `deno task vendor:iswc`. -->
 ---
 title: /iswc-base:runtime — APIs sin custom element
 tags: [iswc-base, skills]
@@ -18,7 +18,7 @@ Inventario: [[transversales/iswc-base/skills/iswc-base/catalog|../catalog.md]] �
 
 ## 1. `iswcLoader` — `core/loader.min.mjs`
 
-Guía larga: [`cdn/loader.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/cdn/loader.md).
+Guía larga: [`cdn/loader.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/cdn/loader.md).
 
 | API | Efecto |
 | --- | --- |
@@ -44,7 +44,7 @@ Pines de apps consumidoras: `deno task sync:pins` (`scripts/sync-pins.mjs`).
 
 ## 2. `IswcUi` / `Ui` — `helpers/ui.min.mjs`
 
-Guía: [`helpers/ui.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/components/helpers/ui.md).
+Guía: [`helpers/ui.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/components/helpers/ui.md).
 
 | Export | Uso |
 | --- | --- |
@@ -75,7 +75,7 @@ Guías: `helpers/utils/md-lite.md`, `md-iswc-fences.md`, `md-hydrate.md`, `md-ed
 ## 4. `response-cache` — `helpers/response-cache.min.mjs`
 
 SWR en IndexedDB (`createResponseCache`, `IswcResponseCache`, `canonico`).  
-Guía: [`helpers/utils/response-cache.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/components/helpers/utils/response-cache.md).
+Guía: [`helpers/utils/response-cache.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/components/helpers/utils/response-cache.md).
 
 ---
 
@@ -120,7 +120,7 @@ initUrlCorta({ server: 'https://api.miapp.com/api' });   // o <html data-url-ser
 
 Tu server debe permitir la consulta desde el origen de la app (CORS) o estar en el mismo origen.
 Si la app carga el kit por el loader, `<iswc-empty-state>` se pide solo; si no, llévalo en su
-HTML. Spec: [`specs/urls-cortas/spec.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/specs/urls-cortas/spec.md).
+HTML. Spec: [`specs/urls-cortas/spec.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/specs/urls-cortas/spec.md).
 
 ---
 
@@ -133,7 +133,7 @@ en el vendor de build del kit (Paty ya lo importa). El loader pega `?h=` con `L.
 
 ## 7. IA en el navegador — `lib/ai/`
 
-Guía: [`src/ai/ai.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/ai/ai.md). Tag con UI: `<iswc-ai-tool>`.
+Guía: [`src/ai/ai.md`](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/ai/ai.md). Tag con UI: `<iswc-ai-tool>`.
 
 | Módulo CDN | Exports |
 | --- | --- |

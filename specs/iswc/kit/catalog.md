@@ -1,4 +1,4 @@
-<!-- Copia de skills/iswc-base/catalog.md del kit Jeff-Aporta/is-webcomponents@5bf9166f897ba640f5161ca23f638e4b94b67be2. No editar: se refresca con `deno task vendor:iswc`. -->
+<!-- Copia de skills/iswc-base/catalog.md del kit Jeff-Aporta/is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2. No editar: se refresca con `deno task vendor:iswc`. -->
 # Catálogo iswc-* (inventario completo)
 
 Fuente viva: regenerar con `node scripts/sondas/sync-skill-catalog.mjs`.
@@ -27,20 +27,20 @@ Skill general: [SKILL.md](SKILL.md) · Runtime sin tag: [tools/runtime.md](tools
 
 | API / módulo | CDN o ruta | Resumen | Guía |
 | --- | --- | --- | --- |
-| `iswcLoader` | `core/loader.min.mjs` | Entry CDN: loadCSS*, load/ensure/has, pin, configure, espejos jsDelivr -> githack -> Pages, sheets, registerApp, SHA quemado. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/cdn/loader.md) |
-| `IswcUi / Ui` | `helpers/ui.min.mjs` | html, adoptCss, define, css, el: primitivas de apps dominio. No es CE. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/components/helpers/ui.md) |
-| `mdToHtml` | `helpers/md-lite.min.mjs` | Markdown -> HTML sin npm; fences codigo e iswc-* (y los diagramas del plugin `iswd-`). | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/components/helpers/utils/md-lite.md) |
-| `resolveIswcFenceTag` | `helpers/md-iswc-fences.min.mjs` | Lang fence iswc-<kind> -> tag del diagrama del plugin (iswd-flowchart, iswd-er-diagram, ...). | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/components/helpers/utils/md-iswc-fences.md) |
-| `hydrateMdEmbeds` | `helpers/md-hydrate.min.mjs` | Carga perezosa de los iswc-* que pusieron los renders por defecto del markdown. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/components/helpers/utils/md-hydrate.md) |
-| `md-editor-api` | `helpers/md-editor-api.min.mjs` | CRUD/normalizacion para iswc-md-editor (endpoints, fieldMap, token). | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/components/helpers/utils/md-editor-api.md) |
-| `IswcResponseCache` | `helpers/response-cache.min.mjs` | SWR IndexedDB: vivo/leer/guardar/invalidar; no bloquea el pintado. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/components/helpers/utils/response-cache.md) |
-| `ai/motores` | `lib/ai/motores.min.mjs` | IA en el navegador sin UI: ejecutar(herramienta, entrada); 13 motores runonweb fuera de los barriles. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/ai/ai.md) |
-| `ai/descarga` | `lib/ai/descarga.min.mjs` | conDescarga: regla única para bajar un modelo (hasta 20 MB toast; más, modal); pospuesta, medidor. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/ai/ai.md) |
-| `ai/vector-local` | `lib/ai/vector-local.min.mjs` | vectorLocal, cargarCorpus, ordenarPorSentido: buscar por significado con el modelo multilingüe; null si no está. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/ai/ai.md) |
-| `ai/orden` | `lib/ai/orden.min.mjs` | ordenarAplanado: exactas primero, luego embeddings y léxico tolerante. Puro. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/ai/ai.md) |
-| `ai/aplanado` | `lib/ai/aplanado.min.mjs` | Reducción de vectores: aplanar, abrirCorpus, empacar; ajustar (PCA/LDA) en aplanado-ajuste para el build. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/src/ai/ai.md) |
-| `url-corta` | `core/url-corta.min.mjs` | initUrlCorta, detectarUrlCorta, resolverUrlCorta: al abrir la app con un enlace corto (#u-<codigo>), pregunta al server de la app y lleva al destino; si no sirve, muestra el estado con <iswc-empty-state>. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/specs/urls-cortas/spec.md) |
-| `sync-pins` | `scripts/sync-pins.mjs (repo)` | Tras commit del kit: propaga SHA a kit-pin / ISS / PIN (deno task sync:pins). | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/5bf9166f897ba640f5161ca23f638e4b94b67be2/scripts/sync-pins.mjs) |
+| `iswcLoader` | `core/loader.min.mjs` | Entry CDN: loadCSS*, load/ensure/has, pin, configure, espejos jsDelivr -> githack -> Pages, sheets, registerApp, SHA quemado. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/cdn/loader.md) |
+| `IswcUi / Ui` | `helpers/ui.min.mjs` | html, adoptCss, define, css, el: primitivas de apps dominio. No es CE. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/components/helpers/ui.md) |
+| `mdToHtml` | `helpers/md-lite.min.mjs` | Markdown -> HTML sin npm; fences codigo e iswc-* (y los diagramas del plugin `iswd-`). | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/components/helpers/utils/md-lite.md) |
+| `resolveIswcFenceTag` | `helpers/md-iswc-fences.min.mjs` | Lang fence iswc-<kind> -> tag del diagrama del plugin (iswd-flowchart, iswd-er-diagram, ...). | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/components/helpers/utils/md-iswc-fences.md) |
+| `hydrateMdEmbeds` | `helpers/md-hydrate.min.mjs` | Carga perezosa de los iswc-* que pusieron los renders por defecto del markdown. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/components/helpers/utils/md-hydrate.md) |
+| `md-editor-api` | `helpers/md-editor-api.min.mjs` | CRUD/normalizacion para iswc-md-editor (endpoints, fieldMap, token). | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/components/helpers/utils/md-editor-api.md) |
+| `IswcResponseCache` | `helpers/response-cache.min.mjs` | SWR IndexedDB: vivo/leer/guardar/invalidar; no bloquea el pintado. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/components/helpers/utils/response-cache.md) |
+| `ai/motores` | `lib/ai/motores.min.mjs` | IA en el navegador sin UI: ejecutar(herramienta, entrada); 13 motores runonweb fuera de los barriles. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/ai/ai.md) |
+| `ai/descarga` | `lib/ai/descarga.min.mjs` | conDescarga: regla única para bajar un modelo (hasta 20 MB toast; más, modal); pospuesta, medidor. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/ai/ai.md) |
+| `ai/vector-local` | `lib/ai/vector-local.min.mjs` | vectorLocal, cargarCorpus, ordenarPorSentido: buscar por significado con el modelo multilingüe; null si no está. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/ai/ai.md) |
+| `ai/orden` | `lib/ai/orden.min.mjs` | ordenarAplanado: exactas primero, luego embeddings y léxico tolerante. Puro. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/ai/ai.md) |
+| `ai/aplanado` | `lib/ai/aplanado.min.mjs` | Reducción de vectores: aplanar, abrirCorpus, empacar; ajustar (PCA/LDA) en aplanado-ajuste para el build. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/src/ai/ai.md) |
+| `url-corta` | `core/url-corta.min.mjs` | initUrlCorta, detectarUrlCorta, resolverUrlCorta: al abrir la app con un enlace corto (#u-<codigo>), pregunta al server de la app y lleva al destino; si no sirve, muestra el estado con <iswc-empty-state>. | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/specs/urls-cortas/spec.md) |
+| `sync-pins` | `scripts/sync-pins.mjs (repo)` | Tras commit del kit: propaga SHA a kit-pin / ISS / PIN (deno task sync:pins). | [docs](https://raw.githubusercontent.com/Jeff-Aporta/is-webcomponents/522a26a031fb97d8318439fc222680e26df418b2/scripts/sync-pins.mjs) |
 
 ## Tags por categoría
 
@@ -87,21 +87,21 @@ Skill general: [SKILL.md](SKILL.md) · Runtime sin tag: [tools/runtime.md](tools
 | Doc | Tags |
 | --- | --- |
 | `media/icon.md` | `<iswc-icon>` |
-| `media/avatar.md` | `<iswc-avatar>` |
-| `media/theme-img.md` | `<iswc-theme-img>` |
-| `media/figure.md` | `<iswc-figure>` |
-| `media/video.md` | `<iswc-video>` |
-| `media/speech.md` | `<iswc-speech>` |
-| `media/media-recorder.md` | `<iswc-media-recorder>` |
-| `media/video-playlist.md` | `<iswc-video-playlist>` |
-| `media/parallax-collage.md` | `<iswc-parallax-collage>` |
-| `media/ai-tool.md` | `<iswc-ai-tool>` |
-| `media/person.md` | `<iswc-person>` |
-| `media/barcode.md` | `<iswc-barcode>` |
-| `media/barcode-scanner.md` | `<iswc-barcode-scanner>` |
-| `media/image-editor.md` | `<iswc-image-editor>` |
 | `media/icon-explorer.md` | `<iswc-icon-explorer>` |
-| `media/qrcode.md` | `<iswc-qrcode>` |
+| [media/avatar.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/avatar.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-avatar>` |
+| [media/theme-img.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/theme-img.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-theme-img>` |
+| [media/figure.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/figure.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-figure>` |
+| [media/video.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/video.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-video>` |
+| [media/speech.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/speech.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-speech>` |
+| [media/media-recorder.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/media-recorder.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-media-recorder>` |
+| [media/video-playlist.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/video-playlist.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-video-playlist>` |
+| [media/parallax-collage.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/parallax-collage.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-parallax-collage>` |
+| [media/ai-tool.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/ai-tool.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-ai-tool>` |
+| [media/person.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/person.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-person>` |
+| [media/barcode.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/barcode.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-barcode>` |
+| [media/barcode-scanner.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/barcode-scanner.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-barcode-scanner>` |
+| [media/image-editor.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/image-editor.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-image-editor>` |
+| [media/qrcode.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/media/qrcode.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-qrcode>` |
 
 ### feedback
 
@@ -290,21 +290,21 @@ Skill general: [SKILL.md](SKILL.md) · Runtime sin tag: [tools/runtime.md](tools
 | `overlays/json-dialog.md` | `<iswc-json-dialog>` |
 | `overlays/semantic-search.md` | `<iswc-semantic-search>` |
 | `overlays/command-palette.md` | `<iswc-command-palette>` |
-| `overlays/pdf-viewer.md` | `<iswc-pdf-viewer>` |
 | `overlays/window.md` | `<iswc-window>` |
+| [overlays/pdf-viewer.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/overlays/pdf-viewer.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-pdf-viewer>` |
 
 ### files
 
 | Doc | Tags |
 | --- | --- |
-| `files/txt-view.md` | `<iswc-txt-view>` |
-| `files/txt-edit.md` | `<iswc-txt-edit>` |
-| `files/csv-view.md` | `<iswc-csv-view>` |
-| `files/csv-edit.md` | `<iswc-csv-edit>` |
-| `files/docx-view.md` | `<iswc-docx-view>` |
-| `files/pptx-view.md` | `<iswc-pptx-view>` |
-| `files/file-view.md` | `<iswc-file-view>` |
-| `files/file-edit.md` | `<iswc-file-edit>` |
+| [files/txt-view.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/files/txt-view.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-txt-view>` |
+| [files/txt-edit.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/files/txt-edit.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-txt-edit>` |
+| [files/csv-view.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/files/csv-view.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-csv-view>` |
+| [files/csv-edit.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/files/csv-edit.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-csv-edit>` |
+| [files/docx-view.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/files/docx-view.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-docx-view>` |
+| [files/pptx-view.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/files/pptx-view.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-pptx-view>` |
+| [files/file-view.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/files/file-view.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-file-view>` |
+| [files/file-edit.md](https://github.com/Jeff-Aporta/iswc-medios/blob/main/src/js/components/iswm/files/file-edit.md) · plugin `Jeff-Aporta/iswc-medios` | `<iswc-file-edit>` |
 
 ### preview
 
@@ -324,6 +324,7 @@ Componentes que ya NO viven en el kit: los publica otra LIB y el kit los carga p
 
 | Plugin | Repo | Tags |
 | --- | --- | --- |
+| `iswc-medios` | [Jeff-Aporta/iswc-medios](https://github.com/Jeff-Aporta/iswc-medios) | `iswc-ai-tool`, `iswc-avatar`, `iswc-barcode-scanner`, `iswc-barcode`, `iswc-figure`, `iswc-image-editor`, `iswc-media-recorder`, `iswc-parallax-collage`, `iswc-person`, `iswc-qrcode`, `iswc-speech`, `iswc-theme-img`, `iswc-video-playlist`, `iswc-video`, `iswc-csv-edit`, `iswc-csv-view`, `iswc-docx-view`, `iswc-file-edit`, `iswc-file-view`, `iswc-pptx-view`, `iswc-txt-edit`, `iswc-txt-view`, `iswc-pdf-viewer` |
 | `iswc-datos` | [Jeff-Aporta/iswc-datos](https://github.com/Jeff-Aporta/iswc-datos) | `iswc-ag-grid`, `iswc-data-grid`, `iswc-gauge`, `iswc-kanban`, `iswc-meta-list`, `iswc-pivot-table`, `iswc-spreadsheet`, `iswc-stat-group`, `iswc-stat`, `iswc-trace-log`, `iswc-transfer`, `iswc-kanban-card`, `iswc-kanban-column`, `iswc-transfer-item` |
 | `diagrams` | [Jeff-Aporta/iswc-diagrams](https://github.com/Jeff-Aporta/iswc-diagrams) ([docs](https://github.com/Jeff-Aporta/iswc-diagrams/tree/main/src/js/components/iswd)) | `iswc-bar-chart`, `iswc-bubble-chart`, `iswc-chart`, `iswc-doughnut-chart`, `iswc-funnel-chart`, `iswc-heatmap`, `iswc-line-chart`, `iswc-map-marker`, `iswc-maps`, `iswc-pie-chart`, `iswc-polar-area-chart`, `iswc-radar-chart`, `iswc-scatter-chart`, `iswc-sparkline`, `iswc-treemap`, `iswc-waterfall-chart`, `iswd-block-diagram`, `iswd-class-diagram`, `iswd-component-diagram`, `iswd-diagram-lightbox`, `iswd-er-diagram`, `iswd-er-editor`, `iswd-flowchart`, `iswd-gantt`, `iswd-journey-map`, `iswd-mindmap`, `iswd-org-chart`, `iswd-quadrant-chart`, `iswd-sankey-diagram`, `iswd-sequence-diagram`, `iswd-state-diagram`, `iswd-swimlane-diagram`, `iswd-timeline`, `iswd-use-case-diagram`, `iswd-venn-diagram` |
 

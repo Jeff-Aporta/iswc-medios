@@ -1,4 +1,4 @@
-// @vendor is-webcomponents@5bf9166f897ba640f5161ca23f638e4b94b67be2 dist/cdn/vendor-distributions/shared/tools/demo-compartida.ts
+// @vendor is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2 dist/cdn/vendor-distributions/shared/tools/demo-compartida.ts
 // No editar: se cambia en el kit y se descarga con `deno task vendor:iswc`.
 // @vendor 2026-10-14T01:16:34.698Z Jeff-Aporta/is-webcomponents@main src/vendor-distributions/shared/tools/demo-compartida.ts
 // @doc https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@main/skills/iswc-foundation/references/17-demo-compartida.md
