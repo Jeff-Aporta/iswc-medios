@@ -1,4 +1,3 @@
-<!-- Copia de skills/iswc-base/SKILL.md del kit Jeff-Aporta/is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2. No editar: se refresca con `deno task vendor:iswc`. -->
 ---
 name: iswc-base
 description: "Obliga a reusar el kit iswc-* (Jeff-Aporta/is-webcomponents) al fundar o extender apps de web components sin framework. Usar cuando hay CDN loader.min.mjs / is-base / palettes, tags iswc-button iswc-dialog iswc-data-grid iswc-chart iswc-icon, APIs IswcUi / md-hydrate / response-cache, apps tipo frontend-webcomponents / tk-*, migraciones desde React/MUI/Svelte, o cuando se pueda reinventar UI del catálogo."
@@ -6,6 +5,7 @@ title: ISWC — stack obligatorio
 tags: [iswc-base, skills]
 aliases: [iswc-base]
 ---
+<!-- Copia de skills/iswc-base/SKILL.md del kit Jeff-Aporta/is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2. No editar: se refresca con `deno task vendor:iswc`. -->
 <!-- @vendor 2026-10-14T16:13:19.844Z Jeff-Aporta/is-webcomponents@main skills/iswc-base/SKILL.md -->
 
 # ISWC — stack obligatorio

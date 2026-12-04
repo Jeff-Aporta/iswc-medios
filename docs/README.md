@@ -30,5 +30,5 @@ Librería (plugin) de Web Components sobre el kit **iswc-base**, creada con `cre
 
 | Documento | Para qué sirve |
 |---|---|
-| [CLAUDE.md](../CLAUDE.md) | Contrato completo en [`AGENTS.md`](AGENTS.md). Estándar común de las LIBs ISWC: [iswc-foundation](https://github.com/Jeff-Aporta/is-webcomponents/blob/5bf9166f897ba640f5161ca23f638e4b94b67be2/skill… |
+| [CLAUDE.md](../CLAUDE.md) | Contrato completo en [`AGENTS.md`](../AGENTS.md). Estándar común de las LIBs ISWC: [iswc-foundation](https://github.com/Jeff-Aporta/is-webcomponents/blob/5bf9166f897ba640f5161ca23f638e4b94b67be2/skill… |
 | [README.md](../README.md) | Librería (plugin) de Web Components sobre el kit **iswc-base**, creada con `create-iswc-lib` (estándar **iswc-foundation**): misma estructura, mismas tareas y mismas reglas que las apps iswc. |

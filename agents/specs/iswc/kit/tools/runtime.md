@@ -1,9 +1,9 @@
-<!-- Copia de skills/iswc-base/tools/runtime.md del kit Jeff-Aporta/is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2. No editar: se refresca con `deno task vendor:iswc`. -->
 ---
 title: /iswc-base:runtime — APIs sin custom element
 tags: [iswc-base, skills]
 aliases: [runtime]
 ---
+<!-- Copia de skills/iswc-base/tools/runtime.md del kit Jeff-Aporta/is-webcomponents@522a26a031fb97d8318439fc222680e26df418b2. No editar: se refresca con `deno task vendor:iswc`. -->
 
 <!-- @vendor 2026-10-14T16:13:19.844Z Jeff-Aporta/is-webcomponents@main skills/iswc-base/tools/runtime.md -->
 # `/iswc-base:runtime` — APIs sin custom element

@@ -102,7 +102,12 @@ for (const rel of SKILL_KIT) {
   texto = await r.text();
   const destino = join(ROOT, 'agents', 'specs', 'iswc', 'kit', rel);
   mkdirSync(dirname(destino), { recursive: true });
-  writeFileSync(destino, `<!-- Copia de skills/iswc-base/${rel} del kit ${REPO}@${pin}. No editar: se refresca con \`deno task vendor:iswc\`. -->\n${unaLinea(fijar(texto))}`);
+  const banner = `<!-- Copia de skills/iswc-base/${rel} del kit ${REPO}@${pin}. No editar: se refresca con \`deno task vendor:iswc\`. -->\n`;
+  const cuerpo = unaLinea(fijar(texto));
+  // El frontmatter va PRIMERO y el banner despues: con el banner delante, el indice maestro
+  // (que lee el frontmatter) no lo encuentra y saca «name: … description: …» como descripcion.
+  const fm = /^(---\r?\n[\s\S]*?\r?\n---[ \t]*\r?\n?)/.exec(cuerpo);
+  writeFileSync(destino, fm ? fm[1] + banner + cuerpo.slice(fm[1].length) : banner + cuerpo);
 }
 
 console.log(`[vendor:iswc] ${ARCHIVOS.length} archivos + deps.json <- is-webcomponents@${pin.slice(0, 12)}`);
