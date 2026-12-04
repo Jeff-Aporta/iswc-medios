@@ -1,16 +1,16 @@
 ---
-title: _wt-homog-iswc-medios · Documentación
+title: iswc-medios · Documentación
 Estado: vigente
 Autor: Jeff Aporta
 tags: [docs, indice]
 aliases: [README, readme]
 ---
 
-# _wt-homog-iswc-medios · Documentación
+# iswc-medios · Documentación
 
 Librería (plugin) de Web Components sobre el kit **iswc-base**, creada con `create-iswc-lib` (estándar **iswc-foundation**): misma estructura, mismas tareas y mismas reglas que las apps iswc.
 
-> El estándar de esta carpeta: [estandar-homogenizacion.md](../agents/specs/estandar-homogenizacion.md).
+> El estándar de esta carpeta: `dsh-homogenize/agents/specs/estandar-homogenizacion.md` (repo canónico `dsh-homogenize`).
 > Cada sección va numerada (`NN-Nombre/`); `999-Adjuntos/` es lo que no es guía de uso.
 
 ## Secciones

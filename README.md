@@ -47,7 +47,7 @@ iswc-medios/
 ├── agents/                       ← material de los agentes (specs, runbooks, scripts)
 ├── scripts/{build,gate,vendor}/
 ├── tests/<area>/*.test.ts      ← pruebas (formato común del kit)
-├── specs/                      ← FOUNDATION, W2H, especificar-what, foundation/, iswc/
+├── agents/specs/               ← FOUNDATION, W2H, especificar-what, foundation/, iswc/
 └── dist/cdn/                   ← artefactos del build (se versionan: es lo que se sirve)
 ```
 
@@ -65,4 +65,4 @@ iswc-medios/
 8. Specs WHAT primero; pruebas de caja negra en `tests/` con el formato común del kit.
 9. Hecho = `deno task test:all` en verde.
 
-Agentes: `AGENTS.md` → `specs/README.md` → `specs/iswc/` (nuevo-componente, demo-componente, nueva-vista, actualizar-pin).
+Agentes: `AGENTS.md` → `agents/specs/README.md` → `agents/specs/iswc/` (nuevo-componente, demo-componente, nueva-vista, actualizar-pin).

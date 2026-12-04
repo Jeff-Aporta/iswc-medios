@@ -10,7 +10,7 @@ aliases: [scripts]
 
 Los **scripts** son las herramientas: escaneos, verificadores y pins. Con `--ayuda`, salida JSON y códigos 0/1/2.
 
-> El estándar completo: [estandar-homogenizacion.md](../specs/estandar-homogenizacion.md).
+> El estándar completo: `dsh-homogenize/agents/specs/estandar-homogenizacion.md` (repo canónico `dsh-homogenize`).
 
 ## Pendiente
 

@@ -1,12 +1,12 @@
 ---
-title: Qué es _wt-homog-iswc-medios
+title: Qué es iswc-medios
 Estado: vigente
 Autor: Jeff Aporta
 tags: [docs, general]
 aliases: [que es, general]
 ---
 
-# Qué es _wt-homog-iswc-medios
+# Qué es iswc-medios
 
 Librería (plugin) de Web Components sobre el kit **iswc-base**, creada con `create-iswc-lib` (estándar **iswc-foundation**): misma estructura, mismas tareas y mismas reglas que las apps iswc.
 
@@ -32,6 +32,6 @@ Librería (plugin) de Web Components sobre el kit **iswc-base**, creada con `cre
 
 ## Qué manda
 
-- [El estándar de estructura](../../agents/specs/estandar-homogenizacion.md): `docs/`, `agents/` y `AGENTS.md`.
+- El estándar de estructura: `dsh-homogenize/agents/specs/estandar-homogenizacion.md` (repo canónico `dsh-homogenize`): `docs/`, `agents/` y `AGENTS.md`.
 - [El índice de la documentación](../README.md).
 - `AGENTS.md` (en la raíz): el índice maestro, sin huérfanos.

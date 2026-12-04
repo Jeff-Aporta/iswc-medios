@@ -83,7 +83,7 @@ if (TRIGGER) {
       extra: [
         `- App: \`${APP}\` (kit \`iswc-base\` pineado).`,
         `- Reporte de pruebas: \`${reporte ?? '(sin reporte)'}\`. Logs por paso: \`.tmp/gate-<paso>.log\`.`,
-        '- Texto del triaje (paso 0): `specs/TRIAJE-REFACTOR.md`.',
+        '- Texto del triaje (paso 0): `skills/iswc-foundation/TRIAJE-REFACTOR.md` (en el kit).',
       ].join('\n'),
     });
     const ruta = escribirContexto(RAIZ, md);

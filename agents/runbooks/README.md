@@ -10,7 +10,7 @@ aliases: [runbooks]
 
 Los **runbooks** describen el CÓMO: los encargos repetibles ya resueltos, con pasos numerados, verificación por paso y qué hacer si falla.
 
-> El estándar completo: [estandar-homogenizacion.md](../specs/estandar-homogenizacion.md).
+> El estándar completo: `dsh-homogenize/agents/specs/estandar-homogenizacion.md` (repo canónico `dsh-homogenize`).
 
 ## Pendiente
 
