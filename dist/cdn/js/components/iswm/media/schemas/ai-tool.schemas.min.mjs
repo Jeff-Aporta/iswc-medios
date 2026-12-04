@@ -1,1 +1,1 @@
-import{z as e}from"https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/lib/zod.min.mjs";var a=e.enum(["plain","card"]),r=e.object({herramienta:e.string(),texto:e.string(),variant:a});export{r as AiToolPropsSchema};
+import{z as e}from"https://cdn.jsdelivr.net/gh/Jeff-Aporta/is-webcomponents@3852636ef32d8a7198f3224b9df90b372eefafa5/dist/cdn/lib/zod.min.mjs";var t=e.enum(["plain","card"]),a=e.object({herramienta:e.string(),texto:e.string(),variant:t});export{a as AiToolPropsSchema};
